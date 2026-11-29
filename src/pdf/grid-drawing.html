@@ -1,0 +1,113 @@
+<!-- Main control section for the Built-in Styles sample. -->
+<div class="control-section">
+    <div class="tablediv" style="font-size: 14px;">
+        <div class="rowdiv">
+            <div class="celldiv">
+                <table style="width: 100%;">
+                    <!-- Provides the built-in table style selection. -->
+                    <tr>
+                        <td style="padding-top: 18px; padding-bottom: 15px;">
+                            <label for="styleName" style="display: inline-block; margin-right: 18px;">
+                                Choose built-in style
+                            </label>
+                            <!-- The DropDownList component is initialized on this input element. -->
+                            <input id="styleName" type="text" />
+                        </td>
+                    </tr>
+
+                    <!-- Displays instructions for generating the styled PDF grid. -->
+                    <tr>
+                        <td style="padding-top: 5px;">
+                            Click Generate PDF to create a document containing a styled PDF grid.
+                            The selected built-in table style, along with the configured header
+                            and banded row settings, will be applied to the table.
+                        </td>
+                    </tr>
+                </table>
+
+                <!-- Generates the PDF document using the selected table style. -->
+                <div style="padding-top: 22px;">
+                    <button id="generateBtn" type="button">Generate PDF</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Provides a short description of the sample. -->
+<div id="action-description">
+    <p>
+        This sample demonstrates how to create and customize a PDF grid using the
+        Syncfusion JavaScript PDF Library. Choose a built-in table style to apply
+        predefined formatting to the PDF grid.
+    </p>
+</div>
+
+<!-- Provides detailed information about the sample features. -->
+<div id="description">
+    <p>
+        This sample demonstrates the table drawing features of the Syncfusion JavaScript PDF Library.
+        It creates a PDF grid from structured JSON data, applies the built-in table style selected from
+        the drop-down list, and draws the grid across multiple PDF pages.
+    </p>
+
+    <!-- Lists the primary features supported by PDF grids. -->
+    <p><strong>Key Features</strong></p>
+    <ul>
+        <li>
+            <strong>PDF grid creation</strong> - Creates structured tables in PDF
+            documents using the <code>PdfGrid</code> API.
+        </li>
+        <li>
+            <strong>Built-in table styles</strong> - Applies the selected table
+            style using the <code>PdfGridBuiltinStyle</code> enumeration.
+        </li>
+        <li>
+            <strong>Grid pagination</strong> - Automatically distributes large
+            datasets across multiple PDF pages while preserving the table layout
+            and structure.
+        </li>
+        <li>
+            <strong>Grid, row, and cell customization</strong> - Supports
+            extensive formatting options at the grid, row, and cell levels,
+            including fonts, padding, borders, colors, and text styling.
+        </li>
+        <li>
+            <strong>Nested grid drawing</strong> - Enables rendering a child grid
+            within a parent grid cell to represent hierarchical or related data.
+        </li>
+        <li>
+            <strong>Horizontal overflow handling</strong> - Supports managing
+            grids that extend beyond the available page width for improved layout
+            control.
+        </li>
+    </ul>
+
+    <!-- Provides the related PDF table documentation. -->
+    <p><strong>Documentation Links</strong></p>
+    <ul>
+        <li>
+            <a target="_blank" rel="noopener noreferrer"
+                href="https://help.syncfusion.com/document-processing/pdf/pdf-library/javascript/tables">
+                Working with Tables
+            </a>
+        </li>
+    </ul>
+
+    <!-- Provides additional JavaScript PDF Library resources. -->
+    <p><strong>More Resources</strong></p>
+    <ul>
+        <li>
+            <a target="_blank" rel="noopener noreferrer"
+                href="https://ej2.syncfusion.com/javascript/documentation/api/pdf/overview">
+                JavaScript PDF Library API Reference
+            </a>
+        </li>
+        <li>
+            <a target="_blank" rel="noopener noreferrer"
+                href="https://www.syncfusion.com/document-sdk/javascript-pdf-library">
+                JavaScript PDF Library Overview
+            </a>
+        </li>
+    </ul>
+</div>

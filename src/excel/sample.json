@@ -1,0 +1,74 @@
+{
+    "name": "Excel",
+    "directory": "excel",
+    "category": "Document Processing Library",
+    "type": "new",
+    "samples": [
+        {
+            "url": "create",
+            "name": "Create",
+            "category": "GETTING STARTED",
+            "type": "new"
+        },
+        {
+            "url": "attendance-tracker",
+            "name": "Attendance Tracker",
+            "category": "Product Showcase",
+            "type": "new"
+        },
+        {
+            "url": "expense-report",
+            "name": "Expense Report",
+            "category": "Product Showcase",
+            "type": "new"
+        },
+        {
+            "url": "yearly-sales",
+            "name": "Yearly Sales",
+            "category": "Product Showcase",
+            "type": "new"
+        },
+        {
+            "url": "format-cells",
+            "name": "Format Cells",
+            "category": "FORMATTING",
+            "type": "new"
+        },
+        {
+            "url": "column-chart",
+            "name": "Column Chart",
+            "category": "CHART",
+            "type": "new"
+        },
+        {
+            "url": "data-validation",
+            "name": "Data Validation",
+            "category": "DATA MANAGEMENT",
+            "type": "new"
+        },
+        {
+            "url": "tables",
+            "name": "Tables",
+            "category": "Business Intelligence",
+            "type": "new"
+        },
+        {
+            "url": "formulas",
+            "name": "Formulas",
+            "category": "FORMULAS",
+            "type": "new"
+        },
+        {
+            "url": "conditional-formatting",
+            "name": "Conditional Formatting",
+            "category": "FORMATTING",
+            "type": "new"
+        },
+        {
+            "url": "protection",
+            "name": "Protection",
+            "category": "SECURITY",
+            "type": "new"
+        }
+    ]
+}
