@@ -1,0 +1,83 @@
+<div class="control-section" style="height: calc(100vh - 230px);">
+    <div class="tablediv" style="font-size:14px">
+        <div class="rowdiv">
+            <div class="celldiv">
+                <table width="100%">
+                    <tr>
+                        <td>
+                            Click the button to generate a password-protected Excel workbook using the Typescript Excel Library. Choose sheet protection to restrict editing of worksheet content or workbook protection to prevent structural changes. The password for the generated workbook is <strong>syncfusion</strong>.
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="left">
+                            <div class="form-group">
+                                <label class="radio-label">
+                                    <input type="radio" class="radio-btn" id="sheetProtection" name="protectionType"
+                                        value="sheet" checked />
+                                    Sheet Protection
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" class="radio-btn" id="workbookProtection"
+                                        name="protectionType" value="workbook" />
+                                    Workbook Protection
+                                </label>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td align="left">
+                            <br />
+                            <input id="protectbtn" class="e-btn" value="Generate Excel"
+                                style="width: 150px; text-transform:capitalize" type="button" />
+                        </td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="action-description">
+     <p>This sample demonstrates worksheet and workbook protection using the Typescript Excel Library.</p>
+</div>
+
+<div id="description">
+    <p>This sample shows how to protect an Excel workbook and its worksheets from unwanted changes. It covers password protection for workbook structure.</p>
+
+    <p><strong>Key Features</strong></p>
+    <ul>
+        <li>Protect the workbook structure.</li>
+        <li>Protect worksheets from unwanted changes.</li>
+        <li>Set passwords for protected content.</li>
+        <li>Lock or unlock selected cells.</li>
+        <li>Allow specific actions on worksheets.</li>
+    </ul>
+    <p><strong>Documentation Link</strong></p>
+    <ul>
+        <li><a target="_blank" href="https://helpstaging.syncfusion.com/document-processing/excel/excel-library/javascript/worksheet-and-workbook-protection">Protection</a></li>
+    </ul>
+</div>
+
+<style>
+    .form-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 24px;
+        align-items: center;
+        margin-top: 14px;
+    }
+
+    .radio-label {
+        display: inline-flex;
+        align-items: center;
+        margin-right: 30px;
+        cursor: pointer;
+        font-weight: normal;
+    }
+
+    .radio-label input[type="radio"] {
+        margin-right: 8px;
+        margin-top: -1px;
+        cursor: pointer;
+    }
+</style>

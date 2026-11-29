@@ -1,0 +1,134 @@
+{
+    "name": "Word",
+    "directory": "word",
+    "category": "Document Processing Library",
+    "type": "new",
+    "samples": [
+        {
+            "url": "helloWorld",
+            "name": "Hello World",
+            "description": "This sample demonstrates how to create a simple Word document using the JavaScript Word Library.",
+            "category": "Getting Started",
+            "type": "new"
+        },
+        {
+            "url": "styles",
+            "name": "Styles",
+            "description": "This sample demonstrates how to apply built-in and custom styles to the contents of a Word document using the JavaScript Word Library.",
+            "category": "Formatting",
+            "type": "new"
+        },
+        {
+            "url": "tableStyles",
+            "name": "Table Style",
+            "description": "This sample demonstrates applying built-in and custom table styles to a Word table.",
+            "category": "Formatting",
+            "type": "new"
+        },
+        {
+            "url": "imageInsertion",
+            "name": "Image Insertion",
+            "description": "This sample demonstrates insertion of an image in a Word document.",
+            "category": "Insert Content",
+            "type": "new"
+        },
+        {
+            "url": "shapes",
+            "name": "Shapes",
+            "description": "This sample demonstrates adding DrawingML shapes to a Word document.",
+            "category": "Insert Content",
+            "type": "new"
+        },
+        {
+            "url": "headerFooter",
+            "name": "Header and Footer",
+            "description": "This sample demonstrates inserting headers and footers with images, text and page number fields in a Word document.",
+            "category": "Insert Content",
+            "type": "new"
+        },
+        {
+            "url": "bookmarks",
+            "name": "Bookmarks",
+            "description": "This sample demonstrates how to insert bookmarks into the Word document using the Syncfusion JavaScript Library.",
+            "category": "Insert Content",
+            "type": "new"
+        },
+        {
+            "url": "forms",
+            "name": "Forms",
+            "description": "This sample demonstrates how to create a simple job application form and fill the form using the Syncfusion JavaScript Library.",
+            "category": "Editing",
+            "type": "new"
+        },
+        {
+            "url": "formatTable",
+            "name": "Format Table",
+            "description": "This sample demonstrates formatting tables, nested tables and tables with images in a Word document.",
+            "category": "Formatting",
+            "type": "new"
+        },
+        {
+            "url": "pieChart",
+            "name": "Pie Chart",
+            "description": "This sample demonstrates how to insert a pie chart into the Word document using Syncfusion JavaScript Word Library.",
+            "category": "Charts",
+            "type": "new"
+        },
+        {
+            "url": "barChart",
+            "name": "Bar Chart",
+            "description": "This sample demonstrates how to insert a bar chart into the Word document using Syncfusion JavaScript Word Library.",
+            "category": "Charts",
+            "type": "new"
+        },
+        {
+            "url": "createEquation",
+            "name": "Create Equation",
+            "description": "This sample demonstrates how to create a Word document with mathematical equations using Syncfusion JavaScript Word Library.",
+            "category": "Mathematical Equation",
+            "type": "new"
+        },
+        {
+            "url": "editEquation",
+            "name": "Edit Equation",
+            "description": "This sample demonstrates how to modify a mathematical equation in a Word document using Syncfusion JavaScript Word Library.",
+            "category": "Mathematical Equation",
+            "type": "new"
+        },
+        {
+            "url": "createLatex",
+            "name": "Create using LaTeX",
+            "description": "This sample demonstrates how to create a Word document with mathematical equation using LaTeX using Syncfusion JavaScript Word Library.",
+            "category": "Mathematical Equation",
+            "type": "new"
+        },
+        {
+            "url": "editLatex",
+            "name": "Edit using LaTeX",
+            "description": "This sample demonstrates how to modify a mathematical equation using LaTeX in a Word document using Syncfusion JavaScript Word Library.",
+            "category": "Mathematical Equation",
+            "type": "new"
+        },
+        {
+            "url": "documentSettings",
+            "name": "Document Settings",
+            "category": "View",
+            "description": "This sample demonstrates how to apply various document settings to the Word document using Syncfusion JavaScript Word Library.",
+            "type": "new"
+        },
+        {
+            "url": "formFillingAndProtection",
+            "name": "Form filling and Protection",
+            "description": "This sample demonstrates how to fill a form and protect the content controls in an existing Word document using the Syncfusion JavaScript Library.",
+            "category": "Content Control",
+            "type": "new"
+        },
+        {
+            "url": "htmlToWord",
+            "name": "HTML to Word",
+            "description": "This sample demonstrates how to convert the HTML to a Word document using the Syncfusion JavaScript Library.",
+            "category": "Conversions",
+            "type": "new"
+        }
+    ]
+}
