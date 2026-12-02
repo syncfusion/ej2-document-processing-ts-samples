@@ -28,9 +28,9 @@ module.exports = {
     resolve: { extensions: ['.ts', '.js'] },
     module: {
         rules: [{
-            // ej2-documenteditor registers its modules (EditorHistory, dialogs, ...) through a bare
+            // ej2-documenteditor/ej2-docx/ej2-xlsx/ej2-pptx register its modules (EditorHistory, dialogs, ...) through a bare
             // `import './all-modules'` while declaring "sideEffects": false; keep that import.
-            test: /node_modules[\\/]@syncfusion[\\/]ej2-documenteditor[\\/].*\.js$/,
+            test: /node_modules[\\/]@syncfusion[\\/](?:ej2-documenteditor|ej2-docx|ej2-xlsx|ej2-pptx)[\\/].*\.js$/,
             sideEffects: true
         }, {
             test: /\.ts$/,
