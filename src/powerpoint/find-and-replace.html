@@ -1,0 +1,98 @@
+<div class="control-section">
+    <div style="font-size: 14px">
+        Click the button to view the generated PowerPoint document. Please note that Microsoft PowerPoint Viewer or Microsoft PowerPoint is required to view the resultant PowerPoint document.
+
+        <div style="margin-top: 10px; display: flex; align-items: center">
+            <span style="margin-right: 10px">Find using:</span>
+            <select id="findUsing" class="e-input" style="width: auto">
+                <option value="0" selected>Text</option>
+                <option value="1">Regex</option>
+            </select>
+        </div>
+
+        <div style="margin-top: 10px; display: flex; align-items: center; flex-wrap: wrap" id="findTextContainer">
+            <span style="margin-right: 10px">Text to Find :</span>
+            <input
+                type="text"
+                id="findText"
+                class="e-input"
+                value="{product}"
+                style="width:300px; margin-right: 20px"
+            />
+            <span style="margin-right: 10px">Text to Replace :</span>
+            <input
+                type="text"
+                id="replaceText"
+                class="e-input"
+                value="Service"
+                style="width:300px"
+            />
+        </div>
+
+        <div
+            style="margin-top: 10px; display: none; align-items: center; flex-wrap: wrap"
+            id="findRegexContainer"
+        >
+            <span style="margin-right: 10px">Regex to Find :</span>
+            <input
+                type="text"
+                id="findRegex"
+                class="e-input"
+                value="{[A-Za-z]+}"
+                style="width:300px; margin-right: 20px"
+            />
+            <span style="margin-right: 10px">Text to Replace :</span>
+            <input
+                type="text"
+                id="replaceTextRegex"
+                class="e-input"
+                value="Service"
+                style="width:300px"
+            />
+        </div>
+
+        <div style="margin-top: 10px; display: flex; align-items: center; flex-wrap: wrap">
+            <label style="display: inline-flex; align-items: center; margin-right: 25px; font-weight: normal; cursor: pointer">
+                <input type="checkbox" id="matchCase" style="margin-right: 8px; margin-top: 0px" />
+                Match case
+            </label>
+
+            <label style="display: inline-flex; align-items: center; margin-right: 25px; font-weight: normal; cursor: pointer">
+                <input type="checkbox" id="matchWholeWord" style="margin-right: 8px; margin-top: 0px" />
+                Match whole word
+            </label>
+
+            <label style="display: inline-flex; align-items: center; font-weight: normal; cursor: pointer">
+                <input type="checkbox" id="replaceFirst" style="margin-right: 8px; margin-top: 0px" />
+                Replace only the first occurrence
+            </label>
+        </div>
+
+        <div style="margin-top: 15px">
+            <button type="button" id="viewTemplate" class="e-btn" style="margin-right: 10px">
+                View Input Template
+            </button>
+
+            <button type="button" id="findAndReplace" class="e-btn">
+                Replace
+            </button>
+        </div>
+    </div>
+</div>
+
+<div id="action-description">
+    <p>This sample demonstrates how to find and replace text in a PowerPoint presentation using the <a
+        href="https://help.syncfusion.com/document-processing/powerpoint/powerpoint-library/javascript/overview"
+        style="text-decoration: none;">JavaScript PowerPoint library</a>.</p>
+</div>
+
+<div id="description">
+    <p>This sample demonstrates how to find and replace text in an existing PowerPoint presentation using text matching or regular expressions.</p>
+
+    <p><strong>Key Features</strong></p>
+    <ul>
+        <li><strong>Find using text</strong> - Find and replace text with options to match case and whole word.</li>
+        <li><strong>Find using regular expressions</strong> - Search and replace text based on regex patterns.</li>
+        <li><strong>Replace first or all occurrences</strong> - Replace only the first occurrence or all occurrences across the presentation.</li>
+    </ul>
+</div>

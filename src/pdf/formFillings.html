@@ -1,0 +1,198 @@
+<div class="control-section">
+    <br>
+    <p class="description">
+        Please note that Adobe Reader or its equivalent is required to view the resultant document.
+    </p>
+    <div class="form-group">
+        <label class="e-label" for="name">Name</label>
+        <input id="name" style="border-bottom: solid black;" />
+    </div>
+    <div class="form-group">
+        <label class="e-label" for="gender">Gender</label>
+        <input id="gender" />
+    </div>
+    <div class="form-group">
+        <label class="e-label" for="dob">Date of Birth</label>
+        <input id="dob" />
+    </div>
+    <div class="form-group">
+        <label class="e-label" for="email">Email ID</label>
+        <input id="email" />
+    </div>
+    <div class="form-group">
+        <label class="e-label" for="state">Coming from</label>
+        <input id="state" />
+    </div>
+    <div class="form-group">
+        <label class="e-label" for="barcodeSymbology">Barcode Symbology</label>
+        <input id="barcodeSymbology" />
+    </div>
+    <div class="form-group">
+        <div class="inline">
+            <input id="newsletter" type="checkbox" />
+            <label class="e-label" for="newsletter" style="font-weight: 600;">
+                Would you like to receive our Newsletter?
+            </label>
+        </div>
+    </div>
+    <div class="btn-row">
+        <button id="btnViewTemplate" class="e-btn" type="button">View Template</button>
+        <button id="btnFillForm" class="e-btn" type="button">Fill Form</button>
+        <button id="btnFillFlatten" class="e-btn" type="button">Fill And Flatten</button>
+    </div>
+    <br>
+</div>
+<div id="action-description" style="margin-bottom: 10px;">
+    <p>
+        This sample demonstrates filling an existing PDF form and adding an application barcode using the selected
+        PDF417, QR, or DataMatrix symbology.
+    </p>
+</div>
+<div id="description">
+    <p>
+        This sample fills form fields in an existing PDF document using the values entered on the page. A unique
+        Application ID is generated for each filled document and encoded using the selected barcode symbology. The
+        Application ID is always flattened, while the remaining form fields can remain editable or be flattened with the
+        complete form.
+    </p>
+    <p><strong>Key Features</strong></p>
+    <ul>
+        <li><strong>Form field filling</strong> - Populate text boxes, checkboxes, radio buttons, and dropdown lists in
+            an existing PDF document.</li>
+        <li><strong>Barcode symbology selection</strong> - Generate PDF417, QR, or DataMatrix barcodes for the
+            Application ID.</li>
+        <li><strong>Application ID flattening</strong> - Always convert the generated Application ID into permanent PDF
+            page content.</li>
+        <li><strong>Form flattening</strong> - Optionally convert all form fields into static document content.</li>
+    </ul>
+    <p><strong>Documentation Links</strong></p>
+    <ul>
+        <li><a target="_blank" rel="noopener noreferrer"
+                href="https://help.syncfusion.com/document-processing/pdf/pdf-library/javascript/formfields">Form
+                Fields</a></li>
+        <li><a target="_blank" rel="noopener noreferrer"
+                href="https://help.syncfusion.com/document-processing/pdf/pdf-library/javascript/formfields#filling-form-fields-in-an-existing-pdf-document">Filling
+                Form Fields</a></li>
+        <li><a target="_blank" rel="noopener noreferrer"
+                href="https://help.syncfusion.com/document-processing/pdf/pdf-library/javascript/formfields#flattening-form-fields-in-a-pdf">Flattening
+                Forms</a></li>
+    </ul>
+</div>
+<style>
+    :root {
+        --bg: #f7f7f7;
+        --border: #d6d6d6;
+        --text: #333333;
+        --primary: #4a90e2;
+        --btn-bg: #e9ecef;
+        --e-border-color: var(--border);
+    }
+
+    body.e-dark-mode {
+        --bg: #0b0b0c;
+        --border: rgba(255, 255, 255, 0.42);
+        --text: #ffffff;
+        --btn-bg: #2b2b2b;
+        --e-border-color: var(--border);
+    }
+
+    @media (prefers-contrast: high),
+    (prefers-contrast: more) {
+        :root {
+            --border: #ffffff;
+            --e-border-color: #ffffff;
+        }
+    }
+
+    .control-section {
+        font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+    }
+
+    .description {
+        font-size: 14px;
+        margin-bottom: 12px;
+        color: inherit;
+    }
+
+    .form-group {
+        margin-bottom: 12px;
+    }
+
+    .e-label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 6px;
+    }
+
+    .inline {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin-top: 4px;
+    }
+
+    .inline input[type="checkbox"] {
+        width: auto;
+        margin: 0;
+    }
+
+    .inline label {
+        margin: 0;
+    }
+
+    .btn-row {
+        display: flex;
+        gap: 12px;
+        margin-top: 14px;
+        flex-wrap: wrap;
+    }
+
+    .form-group .e-input-group.e-control-wrapper {
+        border-bottom: 1 px solid black;
+        border-radius: 4px;
+        height: 40px;
+        display: flex;
+        align-items: center;
+        padding: 0 12px;
+        background: transparent;
+    }
+
+    .form-group .e-input {
+        border: none !important;
+        outline: none !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        height: auto;
+    }
+
+    .form-group .e-control.e-dropdownlist,
+    .form-group .e-control.e-datepicker {
+        border: none !important;
+    }
+
+    .form-group .e-dropdownlist .e-input-group,
+    .form-group .e-datepicker .e-input-group {
+        border: none !important;
+        padding: 0 !important;
+    }
+
+    .form-group .e-input-group-icon {
+        margin-left: auto;
+    }
+
+    .form-group .e-input-group.e-control-wrapper.e-input-focus {
+        border-color: #0078d4 !important;
+        box-shadow: 0 0 0 1px #0078d4;
+    }
+
+    body.e-dark-mode .form-group .e-input-group.e-control-wrapper,
+    body.e-dark-mode .form-group .e-control.e-textbox,
+    body.e-dark-mode .form-group .e-control.e-filled,
+    body.e-dark-mode .form-group .e-input,
+    body.e-dark-mode .form-group .e-dropdownlist .e-input,
+    body.e-dark-mode .form-group .e-datepicker .e-input {
+        background: transparent !important;
+    }
+</style>
