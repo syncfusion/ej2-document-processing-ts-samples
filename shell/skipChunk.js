@@ -1,0 +1,1 @@
+window.sampleSkip = ["ej2-pdf-lib","ej2-pdfviewer-lib","spreadsheet","document-editor","pdf","word","excel","powerpoint"]

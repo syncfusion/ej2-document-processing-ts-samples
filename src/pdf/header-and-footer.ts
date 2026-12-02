@@ -1,16 +1,9 @@
 import { loadCultureFiles } from '../common/culture-loader';
 import { Button } from '@syncfusion/ej2-buttons';
-import { PdfBitmap, PdfBrush, PdfDocument, PdfFontFamily, PdfFontStyle, PdfPage, PdfPageTemplateElement, PdfPen, PdfStandardFont, PdfStringFormat, PdfTextAlignment, PdfVerticalAlignment, Rectangle } from '@syncfusion/ej2-pdf';
-
+import { PdfBitmap, PdfBrush, PdfDocument, PdfFontFamily, PdfFontStyle, PdfMargins, PdfPage, PdfPageSettings, PdfPageTemplateElement, PdfPen, PdfStandardFont, PdfStringFormat, PdfTextAlignment, PdfVerticalAlignment } from '@syncfusion/ej2-pdf';
 interface ContentLine {
     type: string;
     text: string;
-}
-
-// Get client bounds from page settings
-function getClientBounds(page: PdfPage): Rectangle {
-    const bounds: number[] = page._getActualBounds(page._pageSettings);
-    return { x: bounds[0], y: bounds[1], width: bounds[2], height: bounds[3] };
 }
 
 // Fetch text content from URL
@@ -69,10 +62,12 @@ function parsePages(content: string): ContentLine[][] {
             });
 
             // ===== Setup Page Dimensions =====
-            const firstPage: PdfPage = document.addPage();
-            const pageBounds: Rectangle = getClientBounds(firstPage);
-            const pageWidth: number = pageBounds.width;
-            const pageHeight: number = pageBounds.height;
+            const pageSettings: PdfPageSettings = new PdfPageSettings();
+            pageSettings.margins = new PdfMargins(40);
+            pageSettings.size = { width: 595, height: 842 };
+
+            const pageWidth: number = pageSettings.size.width - (pageSettings.margins.left + pageSettings.margins.right);
+            const pageHeight: number = pageSettings.size.height - (pageSettings.margins.top + pageSettings.margins.bottom);
             const headerHeight: number = 72;
             const footerHeight: number = 42;
 
@@ -105,9 +100,9 @@ function parsePages(content: string): ContentLine[][] {
             document.template.top = { template: header };
 
             // ===== Create Pages for Each Content Section =====
-            const pages: PdfPage[] = [firstPage];
-            for (let i: number = 1; i < pageSections.length; i++) {
-                pages.push(document.addPage());
+            const pages: PdfPage[] = [];
+            for (let i: number = 0; i < pageSections.length; i++) {
+                pages.push(document.addPage(pageSettings));
             }
 
             // ===== Define Fonts and Formats =====

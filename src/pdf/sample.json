@@ -37,16 +37,31 @@
             "type": "update"
         },
         {
+            "url": "multilingualText",
+            "name": "Multilingual Text",
+            "description":"This sample demonstrates drawing multilingual text in a PDF document using Unicode TrueType fonts. It also demonstrates multilingual text rendering in PDF form fields and free-text annotations.",
+            "category": "DRAWING TEXT",
+            "type": "new"
+        },
+        {
             "url": "textFlow",
             "name": "Text Flow",
             "description":"This sample demonstrates the creation of PDF document with large text that flows over multiple pages. The user can also draw multiple paragraphs sequentially.",
             "category": "DRAWING TEXT"
         },
         {
+            "url":"barcode-drawing",
+			"name": "Barcode Drawing",
+			"description":"This sample demonstrates drawing QR Code, Data Matrix, PDF417, and linear barcodes in a PDF document using the JavaScript PDF Library.",
+			"category": "GRAPHICS",
+            "type": "new"
+        },
+        {
             "url":"shapes",
 			"name": "Shapes",
 			"description":"This sample demonstrates drawing of shapes such as Ellipse, Arcs, Polygon, Pie, and Rectangle in the PDF document.",
-			"category": "GRAPHICS"
+			"category": "GRAPHICS",
+            "type": "update"
         },
         {
             "url":"imageInsertion",
@@ -132,6 +147,13 @@
             "type": "new"
         },
         {            
+            "url":"table-customization",
+			"name": "Customization",
+			"description":"This sample demonstrates drawing tables with customized borders, styled headers, and nested table content in a PDF document.",
+			"category": "TABLES",
+            "type": "new"
+        },
+        {            
             "url":"annotations",
 			"name": "Annotations",
             "type": "update",
@@ -142,7 +164,8 @@
             "url":"formFillings",
 			"name": "Form Filling",
 			"description":"This sample shows how to fill the existing form fields in a PDF document. It also supports flattening the form fields.",
-			"category": "USER INTERACTIONS"
+			"category": "USER INTERACTIONS",
+            "type": "update"
         },
         {            
             "url":"bookmark",
